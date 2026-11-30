@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>한양대 주변 맛집 | 1조</title>
+    <style>
+        :root {
+            --main: #E8590C;
+            --point: #5C3D2E;
+            --bg: #FFF8F0;
+            --text: #333;
+        }
+
+        body {
+            font-family: 'Pretendard', -apple-system, sans-serif;
+            background-color: var(--bg); 
+            color: var(--text);
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        /* --- 상단 주황색 메뉴판 --- */
+        header {
+            width: 100%;
+            background-color: var(--main);
+            text-align: center;
+            padding: 3rem 1rem 1rem;
+            border: none; /* 갈색 테두리 완전 삭제 */
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.8rem;
+            font-weight: 800;
+            color: #FFFFFF; 
+        }
+
+        header p {
+            margin: 0.5rem 0 1.5rem;
+            color: #FFFFFF;
+            font-size: 1.2rem;
+            font-weight: 600;
+            opacity: 0.9;
+        }
+
+        nav {
+            display: flex;
+            justify-content: center;
+            gap: 1.5rem;
+            margin-top: 1rem;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #FFFFFF; 
+            font-weight: 700;
+            font-size: 1.1rem;
+            padding: 0.5rem 1rem;
+            border-radius: 8px;
+            transition: all 0.2s ease;
+        }
+
+        nav a:hover {
+            background-color: #FFFFFF;
+            color: var(--main);
+        }
+
+        /* --- 중앙 콘텐츠 영역 --- */
+        main {
+            flex: 1;
+            width: 100%;
+            max-width: 500px;
+            padding: 4rem 1.5rem;
+            box-sizing: border-box;
+        }
+
+        .grid-boxes {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+        }
+
+        /* --- 주황색 버튼 --- */
+        .box {
+            display: block;
+            text-align: center;
+            padding: 2.5rem;
+            background-color: var(--main);
+            color: #FFFFFF;
+            border: none; /* 갈색 테두리 완전 삭제 */
+            border-radius: 16px;
+            text-decoration: none;
+            font-size: 1.8rem;
+            font-weight: 800;
+            transition: all 0.2s ease;
+            box-shadow: 0 4px 12px rgba(232, 89, 12, 0.2);
+        }
+
+        .box:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px rgba(232, 89, 12, 0.4);
+            background-color: #D64C05; /* 마우스 올렸을 때 살짝 진해짐 */
+        }
+
+        /* --- Thanks 버튼 --- */
+        .thanks-section {
+            margin-top: 4rem;
+            text-align: center;
+        }
+
+        .thanks-box {
+            display: inline-block;
+            padding: 1.2rem 3rem;
+            background-color: var(--main);
+            color: #FFFFFF;
+            border: none; /* 갈색 테두리 완전 삭제 */
+            text-decoration: none;
+            border-radius: 50px;
+            font-size: 1.2rem;
+            font-weight: 700;
+            transition: all 0.2s ease;
+            box-shadow: 0 4px 10px rgba(232, 89, 12, 0.2);
+        }
+
+        .thanks-box:hover {
+            transform: scale(1.05);
+            background-color: #FFFFFF;
+            color: var(--main);
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>한양대 주변 맛집</h1>
+        <p>1조</p>
+        <nav>
+            <a href="index.html">홈</a>
+            <a href="korean.html">한식</a>
+            <a href="western.html">양식</a>
+            <a href="dessert.html">디저트</a>
+        </nav>
+    </header>
+
+    <main>
+        <div class="grid-boxes">
+            <a href="korean.html" class="box">Korean 한식</a>
+            <a href="western.html" class="box">Western 양식</a>
+            <a href="dessert.html" class="box">Dessert 디저트</a>
+        </div>
+
+        <div class="thanks-section">
+            <a href="thanks.html" class="thanks-box">감사 인사 & 출처</a>
+        </div>
+    </main>
+
+</body>
+</html>
