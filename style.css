@@ -111,7 +111,6 @@ main section {
 /* 링크 */
 a {
     color: #E8590C;
-    overflow-wrap: break-word;
 }
 
 .back-button {
